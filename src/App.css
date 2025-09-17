@@ -1,0 +1,132 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.counter-container {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 3rem 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  max-width: 400px;
+  width: 100%;
+}
+
+.counter-container h1 {
+  color: #333;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.counter-display {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.counter-value {
+  font-size: 4rem;
+  font-weight: bold;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.counter-btn {
+  padding: 1rem 1.5rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 60px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.counter-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.counter-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.increment {
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  color: white;
+}
+
+.increment:hover {
+  background: linear-gradient(135deg, #45a049, #3d8b40);
+}
+
+.decrement {
+  background: linear-gradient(135deg, #f44336, #da190b);
+  color: white;
+}
+
+.decrement:hover {
+  background: linear-gradient(135deg, #da190b, #c1170a);
+}
+
+.reset {
+  background: linear-gradient(135deg, #ff9800, #f57c00);
+  color: white;
+}
+
+.reset:hover {
+  background: linear-gradient(135deg, #f57c00, #ef6c00);
+}
+
+.counter-info {
+  margin-top: 2rem;
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.counter-info p {
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .counter-container {
+    padding: 2rem 1rem;
+    margin: 1rem;
+  }
+  
+  .counter-value {
+    font-size: 3rem;
+  }
+  
+  .button-group {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .counter-btn {
+    padding: 0.8rem 1rem;
+    font-size: 1.2rem;
+  }
+}
